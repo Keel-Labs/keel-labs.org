@@ -76,6 +76,15 @@ a {
   background-size: 44px 44px;
 }
 
+.project-art-game img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
 .project-art-home {
   background:
     radial-gradient(circle at 73% 30%, rgba(213, 180, 90, 0.26), transparent 28%),
