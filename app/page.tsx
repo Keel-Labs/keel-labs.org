@@ -1,5 +1,16 @@
 const projects = [
   {
+    name: "Ramayana: The Epic Game",
+    kicker: "Relive the ancient epic as a game",
+    descriptionLead: "Walk in Rama's footsteps through the Ramayana.",
+    description:
+      "An indie action-adventure for iPhone and Android, built from scratch by our family. Battle the forest full of rakshasas, get the golden deer for Sita, fly as Jatayu to stop Ravana, and much more. Android coming soon.",
+    site: "https://theramayanagame.com/",
+    github: null,
+    palette: "bg-[#201d18] text-[#f7f1e4]",
+    art: "game",
+  },
+  {
     name: "Keel Brain",
     kicker: "Personal AI chief of staff",
     descriptionLead: "An AI assistant whose memory belongs to you.",
@@ -63,6 +74,14 @@ function ProjectArt({ type }: { type: string }) {
         <div className="tone-arm" />
         <div className="wave wave-one" />
         <div className="wave wave-two" />
+      </div>
+    );
+  }
+
+  if (type === "game") {
+    return (
+      <div className="project-art project-art-game" aria-hidden="true">
+        <img alt="" src="/ramayana-game.jpg" />
       </div>
     );
   }
