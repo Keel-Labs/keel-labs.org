@@ -4,7 +4,7 @@ const projects = [
     kicker: "Relive the ancient epic as a game",
     descriptionLead: "Walk in Rama's footsteps through the Ramayana.",
     description:
-      "An indie action-adventure for iPhone and Android, built from scratch by our family. Battle the forest full of rakshasas, get the golden deer for Sita, fly as Jatayu to stop Ravana, and much more. Android coming soon.",
+      "An indie action-adventure for iPhone and Android, built from scratch by our family. Battle the forest full of rakshasas, get the golden deer for Sita, fly as Jatayu to stop Ravana, and much more.",
     site: "https://theramayanagame.com/",
     github: null,
     palette: "bg-[#201d18] text-[#f7f1e4]",
